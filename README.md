@@ -11,6 +11,10 @@ yo this pcb stuff dont make sense but im getting along with it, hopefully my nex
 <img width="372" height="816" alt="image" src="https://github.com/user-attachments/assets/bf183a09-e413-4818-a32e-23cf7bee308e" />
 <br>
 god help me i dont understand anything😭
+<br>
+<img width="399" height="822" alt="image" src="https://github.com/user-attachments/assets/56e1f67a-a155-43cc-b5a7-0afbae7756c2" />
+<br>
+i understand it now.
 
 
 
